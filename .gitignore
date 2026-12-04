@@ -1,0 +1,15 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local logs, environment overrides, and temporary files
+*.log
+.env
+.env.*
+!.env.example
+*.tmp
+*.bak
