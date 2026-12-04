@@ -24,7 +24,7 @@ validate_threshold MEMORY_THRESHOLD "$MEMORY_THRESHOLD"
 validate_threshold SWAP_THRESHOLD "$SWAP_THRESHOLD"
 validate_threshold DISK_THRESHOLD "$DISK_THRESHOLD"
 
-for command_name in top free df awk date tee; do
+for command_name in top free df awk date tee numfmt; do
   command -v "$command_name" >/dev/null 2>&1 || fail "Required command not found: $command_name"
 done
 

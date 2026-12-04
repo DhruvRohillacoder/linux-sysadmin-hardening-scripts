@@ -79,7 +79,7 @@ A successful health-monitor run prints timestamped entries similar to:
 
 ```text
 2026-01-01T12:00:00+00:00 INFO CPU usage: 8.0% (alert threshold: 80%).
-2026-01-01T12:00:00+00:00 INFO RAM usage: 32.4% (available: 2.1GiB); alert threshold: 85%).
+2026-01-01T12:00:00+00:00 INFO RAM usage: 32.4% (available: 2.1GB); alert threshold: 85%).
 2026-01-01T12:00:00+00:00 INFO Swap usage: 0.0% (alert threshold: 50%).
 2026-01-01T12:00:00+00:00 INFO Root filesystem usage: 41% (alert threshold: 85%).
 2026-01-01T12:00:00+00:00 OK All monitored metrics are below their alert thresholds.
